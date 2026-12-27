@@ -1,0 +1,9 @@
+__pycache__/
+# los dibujos y los PDF se generan; no se guardan aqui
+dibujos/
+salida/
+*.pdf
+*.png
+*.jpg
+*.webp
+.env
